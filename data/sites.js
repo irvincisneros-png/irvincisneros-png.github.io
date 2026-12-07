@@ -2208,5 +2208,61 @@ window.SITES = [
     "featured": false,
     "audience": "students",
     "shot": "shots/ground-truth.webp"
+  },
+  {
+    "id": "creek-crisis",
+    "repo": "creek-crisis",
+    "url": "https://irvincisneros-png.github.io/creek-crisis/",
+    "title": "Creek Crisis",
+    "subject": "science",
+    "years": [
+      7
+    ],
+    "topics": [
+      "Solutions & mixtures",
+      "Separating mixtures",
+      "Water"
+    ],
+    "kind": "game",
+    "tagline": "Five illustrated levels: sort particles, run a virtual separation practical, yandy with a coolamon, operate a desal plant, then save a polluted creek.",
+    "description": "A fully online Year 7 separating-mixtures game built for a relief lesson. Particle Catcher (element/compound/mixture), Field Lab virtual practical (sieve, separating funnel, filtration, magnet, evaporation in the right order), Coolamon Camp (yandying physics model plus soaks, leaching and Baiame's Ngunnhu), Desal Plant (reverse osmosis operator), and Gumtree Creek (model pollution, hypothesis, fair test, treatment trials, reflection). Students finish by copying an auto-generated lab report.",
+    "outcomes": [
+      "4.4.2",
+      "4.4.3",
+      "4.4.4",
+      "4.4.5",
+      "4.4.6",
+      "4.5.1"
+    ],
+    "features": [
+      "game",
+      "virtual investigations",
+      "illustrated art",
+      "copyable lab report",
+      "keyboard shortcuts"
+    ],
+    "teacher_url": null,
+    "live_ok": true,
+    "last_push": "2026-12-07",
+    "stack": "vanilla HTML5 canvas, single file",
+    "maker_status": "needs-polish",
+    "public_badge": "beta",
+    "coverage": "Complete: 5 levels covering 4.4.2-4.4.6 and 4.5.1; Codex adversarial review run and fixes applied",
+    "issues": [
+      "Not yet trialled with a class or on a real Chromebook",
+      "Magnet, coolamon and creek drag still need a mouse or touch"
+    ],
+    "next_steps": [
+      "Class trial in a relief lesson",
+      "Decide how it sits alongside MatterLab and MixLab for Y7 Term 4"
+    ],
+    "unpushed_note": null,
+    "notes": "Overlaps MatterLab/MixLab topics but is a game rather than a lesson menu.",
+    "focus": [
+      "y7-solutions"
+    ],
+    "featured": false,
+    "audience": "students",
+    "shot": "shots/creek-crisis.webp"
   }
 ];
